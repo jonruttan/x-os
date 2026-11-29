@@ -10,27 +10,27 @@
 ;
 ; Both tools read this file as text, a row a line.
 
-(source x-lang      "https://github.com/jonruttan/x-lang.git"      "8de57e103201dbb1840c60f2a2c4daf35b3a46c9") ; v0.65.0
+(source x-lang      "https://github.com/jonruttan/x-lang.git"      "50613fe5655c8e31f98207612076c60068258e15") ; v0.67.0
 (source x-ash       "https://github.com/jonruttan/x-ash.git"       "bea2f7f36f9ccde694c5940d64b962f700528bff") ; main
-(source x-coreutils "https://github.com/jonruttan/x-coreutils.git" "334a6826988e6657a15374fe0d92c83779e7e470") ; main
+(source x-coreutils "https://github.com/jonruttan/x-coreutils.git" "0d2f01da15f090d092cb3eaf4e27f29b9a7b5257") ; main
 (source x-grep      "https://github.com/jonruttan/x-grep.git" "f0ec4dba038a78454b03747f748725c392e51e2b") ; main
 (source x-sed       "https://github.com/jonruttan/x-sed.git" "2c3b65e7d438180f19230a24e731bedad57a0bdd") ; main
-(source x-awk       "https://github.com/jonruttan/x-awk.git" "946d823d84670d6cd43b120ce8819d77215b72eb") ; main
-(source x-cc        "https://github.com/jonruttan/x-cc.git" "3f2a2406011caa31466b44fb76cfc44c67c13fcb") ; main
-(source x-python    "https://github.com/jonruttan/x-python.git" "80c94c11f70b10a7f327e23dc95e8389110d4889") ; main
+(source x-awk       "https://github.com/jonruttan/x-awk.git" "5f477e175a202284593fe501826a90739223c87b") ; main
+(source x-cc        "https://github.com/jonruttan/x-cc.git" "cc42ce6dc1d29a85061bdf8a1b2b6fa748dbd172") ; main
+(source x-python    "https://github.com/jonruttan/x-python.git" "cb0838d3556b519a422bd85cec11a2659963b07f") ; main
 (source x-logo      "https://github.com/jonruttan/x-logo.git" "dcd8d14a16fd0a01503fb6522bb5e9161a1c7030") ; main
 (source x-make      "https://github.com/jonruttan/x-make.git" "227184ceadc498a7b6399b157c957aa90f33e959") ; main
 (source x-infocom   "https://github.com/jonruttan/x-infocom.git" "123308f12dad03ee238e53f49f97568c590eb3b6") ; main
-(source x-ssh       "https://github.com/jonruttan/x-ssh.git" "f5c1fafa82c88877cc94e5502dfc5e5c0e1b4283") ; main
+(source x-ssh       "https://github.com/jonruttan/x-ssh.git" "94ce46dade780b523d164b851b4cd33d0c90a187") ; main
 (source x-git       "https://github.com/jonruttan/x-git.git" "da4657b66e81302da52fff5a81e18966bb66221c") ; main
-(source x-tmux      "https://github.com/jonruttan/x-tmux.git" "9adf641273cd32eee5d259fc4eadc17a77ef9810") ; main
-(source x-browse    "https://github.com/jonruttan/x-browse.git" "5a8600339a893d76f0dd00ee05f71a88819cc0c5") ; main
-(source x-chess     "https://github.com/jonruttan/x-chess.git" "39ff0d0c8b37d735a01dff6d2a0a9d95565cbf7c") ; main
-(source x-roguelike "https://github.com/jonruttan/x-roguelike.git" "80dfa202511da16d434039fc44fdf213a170b33e") ; main
+(source x-tmux      "https://github.com/jonruttan/x-tmux.git" "9b23f3ba0b45ad8609ee7c56a7f20105f7ed5edc") ; main
+(source x-browse    "https://github.com/jonruttan/x-browse.git" "e9fd814017f31a6b4124a8f324b91e7d49004493") ; main
+(source x-chess     "https://github.com/jonruttan/x-chess.git" "adb192059cc3c72d8444f343fe8eca970682f9a9") ; main
+(source x-roguelike "https://github.com/jonruttan/x-roguelike.git" "26aeddb7b3185d437d13886b49d79d4578bebade") ; main
 (source x-doc       "https://github.com/jonruttan/x-doc.git" "a96d48c95819c547513cebee9ab03898c4cae3f1") ; main
 (source x-top       "https://github.com/jonruttan/x-top.git" "6b4b268186729b77ceb7d417b037bb80480d7dc6") ; main
 (source x-lib-gfx   "https://github.com/jonruttan/x-lib-gfx.git" "4c50ea70902c904b1e9872433ab5fa588f30c3fd") ; v0.2.0
-(source x-bundle    "https://github.com/jonruttan/x-bundle.git" "9f9fdd213b053309ec022011fd4991c6f86b7841") ; main
+(source x-bundle    "https://github.com/jonruttan/x-bundle.git" "1bd9e47d0f455998d92c7faf18b537e7508940de") ; main
 
 (track x-lang      release)
 (track x-ash       main)
