@@ -71,12 +71,12 @@ send "\004"
 await {\x1b\[K# } "shell prompt after x"
 # x-tmux's screen engine, compiled and proven as a session starts: a pane
 # drawn by the reference engine until it is, and seven seconds to build.
+# A bare `x -l tmux` is new-session, and the server runs vt-jit! before it
+# serves, so a status line naming the pane's shell says the engine is built.
+# The shell's exit ends the last session, and the server with it.
 send "x -l tmux\r"
-await {\x1b\[Ktmux> } "prompt from x-tmux"
-send "(write (vt-jit!))\r"
-await "\n#t\r" "x-tmux's compiled screen"
-await {\x1b\[Ktmux> } "prompt from x-tmux after its engine"
-send "\004"
+await {0:sh\*} "status line from x-tmux"
+send "exit\r"
 await {\x1b\[K# } "shell prompt after x-tmux"
 # Python's first prompt at a terminal makes the lexer its editor paints
 # and matches brackets with, which no state image can hold: uncompiled,

@@ -10,13 +10,13 @@
 ;
 ; Both tools read this file as text, a row a line.
 
-(source x-lang      "https://github.com/jonruttan/x-lang.git"      "6cf8d1588929a51e59b83498c0ea74d33f7eb5fc") ; v0.68.0
+(source x-lang      "https://github.com/jonruttan/x-lang.git"      "ab84fa623cc44e8ec09f8ceaedec82dffa3a1052") ; v0.69.0
 (source x-ash       "https://github.com/jonruttan/x-ash.git"       "f1c1699462e8320169c1e30dd24150ee5906ffb0") ; main
 (source x-coreutils "https://github.com/jonruttan/x-coreutils.git" "5a35de264dc9fe5714031a2ebf9a61869657a71c") ; main
 (source x-grep      "https://github.com/jonruttan/x-grep.git" "97c501d237eac3e4696c347f01dd86bddc7eb9ff") ; main
 (source x-sed       "https://github.com/jonruttan/x-sed.git" "33c8fb05b903196a0d55fed5a50e4db01602c265") ; main
 (source x-awk       "https://github.com/jonruttan/x-awk.git" "5f477e175a202284593fe501826a90739223c87b") ; main
-(source x-cc        "https://github.com/jonruttan/x-cc.git" "cc42ce6dc1d29a85061bdf8a1b2b6fa748dbd172") ; main
+(source x-cc        "https://github.com/jonruttan/x-cc.git" "4bf0e79516205a345906a9b192390e1ba17fc77e") ; main
 (source x-python    "https://github.com/jonruttan/x-python.git" "3fd5a3a2c6e174147e179ef5d31762fc59eb707f") ; main
 (source x-logo      "https://github.com/jonruttan/x-logo.git" "bf0cc04c2b2d52a34dc2f237c1f85bfd1547a3a5") ; main
 (source x-make      "https://github.com/jonruttan/x-make.git" "c2b89c9d33ca08e93d176de626997f0db96a9698") ; main
@@ -30,6 +30,7 @@
 (source x-doc       "https://github.com/jonruttan/x-doc.git" "5ba66f13fdf1177440161e8dca3422367f062aab") ; main
 (source x-top       "https://github.com/jonruttan/x-top.git" "eb8555e300129b3df4ed20749e3fae6e267091af") ; main
 (source x-lib-gfx   "https://github.com/jonruttan/x-lib-gfx.git" "4c50ea70902c904b1e9872433ab5fa588f30c3fd") ; v0.2.0
+(source x-lib-vt    "https://github.com/jonruttan/x-lib-vt.git" "adf63d7d6c95829f49c6da1af13be2251df3a780") ; v0.2.0
 (source x-bundle    "https://github.com/jonruttan/x-bundle.git" "5a4ffe4fd0db42561d7446f5717a8abd028e25b3") ; main
 
 (track x-lang      release)
@@ -52,4 +53,5 @@
 (track x-doc       main)
 (track x-top       main)
 (track x-lib-gfx   release)
+(track x-lib-vt    release)
 (track x-bundle    main)
