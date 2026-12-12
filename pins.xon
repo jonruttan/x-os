@@ -17,7 +17,7 @@
 (source x-sed       "https://github.com/jonruttan/x-sed.git" "bdcd726f89e3cecaac297d24a6ef4d3017594980") ; main
 (source x-awk       "https://github.com/jonruttan/x-awk.git" "b97070df07b8dbcfb04a09398cd284bacf4e6dd3") ; main
 (source x-cc        "https://github.com/jonruttan/x-cc.git" "60b6b7a5825bd552f9f9d4e80fb391bfcc46cf94") ; main
-(source x-python    "https://github.com/jonruttan/x-python.git" "e2296ce0df2b3ed32c1f547914689868fd736c77") ; main
+(source x-python    "https://github.com/jonruttan/x-python.git" "cf0b1c761da40a61cc0512b4f8e06cfadb18ed7c") ; main
 (source x-logo      "https://github.com/jonruttan/x-logo.git" "bf0cc04c2b2d52a34dc2f237c1f85bfd1547a3a5") ; main
 (source x-make      "https://github.com/jonruttan/x-make.git" "c2b89c9d33ca08e93d176de626997f0db96a9698") ; main
 (source x-infocom   "https://github.com/jonruttan/x-infocom.git" "539d7014f34dbb699f7eda4ee0ebdeab2ea0659b") ; main
@@ -26,11 +26,12 @@
 (source x-tmux      "https://github.com/jonruttan/x-tmux.git" "939c264aa49c758494004761930f1e3ca591c3df") ; main
 (source x-browse    "https://github.com/jonruttan/x-browse.git" "f82dfd6e235044fffda1701dc100825574bcf167") ; main
 (source x-chess     "https://github.com/jonruttan/x-chess.git" "428a4a9462c8951bc072e34964c854ceada7d461") ; main
-(source x-roguelike "https://github.com/jonruttan/x-roguelike.git" "d5d4945a0022a2d1e48981ee6bbdccb9f2f099d1") ; main
+(source x-roguelike "https://github.com/jonruttan/x-roguelike.git" "533e2fd31d6d5afdff59346a1de755ba98e641fe") ; main
 (source x-doc       "https://github.com/jonruttan/x-doc.git" "5ba66f13fdf1177440161e8dca3422367f062aab") ; main
 (source x-top       "https://github.com/jonruttan/x-top.git" "eb8555e300129b3df4ed20749e3fae6e267091af") ; main
 (source x-lib-gfx   "https://github.com/jonruttan/x-lib-gfx.git" "8f41a43006d11ed12f7a9b97a4ec2452fa4d15e2") ; v0.3.0
 (source x-lib-vt    "https://github.com/jonruttan/x-lib-vt.git" "adf63d7d6c95829f49c6da1af13be2251df3a780") ; v0.2.0
+(source x-lib-tui   "https://github.com/jonruttan/x-lib-tui.git" "dad3c5641869bdc264fcefa16ff26089bd0ec981") ; v0.2.0
 (source x-bundle    "https://github.com/jonruttan/x-bundle.git" "5a4ffe4fd0db42561d7446f5717a8abd028e25b3") ; main
 
 (track x-lang      release)
@@ -54,4 +55,5 @@
 (track x-top       main)
 (track x-lib-gfx   release)
 (track x-lib-vt    release)
+(track x-lib-tui   release)
 (track x-bundle    main)
