@@ -26,7 +26,7 @@
 (source x-tmux      "https://github.com/jonruttan/x-tmux.git" "939c264aa49c758494004761930f1e3ca591c3df") ; main
 (source x-browse    "https://github.com/jonruttan/x-browse.git" "f82dfd6e235044fffda1701dc100825574bcf167") ; main
 (source x-chess     "https://github.com/jonruttan/x-chess.git" "428a4a9462c8951bc072e34964c854ceada7d461") ; main
-(source x-roguelike "https://github.com/jonruttan/x-roguelike.git" "d5d4945a0022a2d1e48981ee6bbdccb9f2f099d1") ; main
+(source x-roguelike "https://github.com/jonruttan/x-roguelike.git" "533e2fd31d6d5afdff59346a1de755ba98e641fe") ; main
 (source x-doc       "https://github.com/jonruttan/x-doc.git" "5ba66f13fdf1177440161e8dca3422367f062aab") ; main
 (source x-top       "https://github.com/jonruttan/x-top.git" "eb8555e300129b3df4ed20749e3fae6e267091af") ; main
 (source x-lib-gfx   "https://github.com/jonruttan/x-lib-gfx.git" "8f41a43006d11ed12f7a9b97a4ec2452fa4d15e2") ; v0.3.0
