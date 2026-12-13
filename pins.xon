@@ -31,6 +31,7 @@
 (source x-top       "https://github.com/jonruttan/x-top.git" "c30f91ed10ecd4930c685fe44578c543ea24c4e2") ; main
 (source x-lib-gfx   "https://github.com/jonruttan/x-lib-gfx.git" "8f41a43006d11ed12f7a9b97a4ec2452fa4d15e2") ; v0.3.0
 (source x-lib-vt    "https://github.com/jonruttan/x-lib-vt.git" "adf63d7d6c95829f49c6da1af13be2251df3a780") ; v0.2.0
+(source x-lib-tui   "https://github.com/jonruttan/x-lib-tui.git" "dad3c5641869bdc264fcefa16ff26089bd0ec981") ; v0.2.0
 (source x-bundle    "https://github.com/jonruttan/x-bundle.git" "90b272e1e196edc6869d3ebdb52742fc0f76c326") ; main
 
 (track x-lang      release)
