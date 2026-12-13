@@ -54,4 +54,5 @@
 (track x-top       main)
 (track x-lib-gfx   release)
 (track x-lib-vt    release)
+(track x-lib-tui   release)
 (track x-bundle    main)
