@@ -10,7 +10,7 @@
 ;
 ; Both tools read this file as text, a row a line.
 
-(source x-lang      "https://github.com/jonruttan/x-lang.git"      "b2b93ce6ec7641f30e87cfbd94c6f5bb71e38d9b") ; v0.70.0
+(source x-lang      "https://github.com/jonruttan/x-lang.git"      "804f066ce3a3383942dd70d94abc6feb4aed2fc5") ; v0.71.0
 (source x-ash       "https://github.com/jonruttan/x-ash.git"       "875f19f3393f2dedd3eaf331799f6b2c9132702c") ; main
 (source x-coreutils "https://github.com/jonruttan/x-coreutils.git" "220a93dfddbb2c4c8faedb4747aac95c1a2ef5b4") ; main
 (source x-grep      "https://github.com/jonruttan/x-grep.git" "6c8610ba527eb1ef4d64b89a528dba0e27a1c519") ; main
@@ -28,10 +28,11 @@
 (source x-chess     "https://github.com/jonruttan/x-chess.git" "1d656642eedad0164ac0d2c1075bf76cfa2833c3") ; main
 (source x-roguelike "https://github.com/jonruttan/x-roguelike.git" "cec4838dce1ed945f0da5e07c13522ef43e36275") ; main
 (source x-doc       "https://github.com/jonruttan/x-doc.git" "283b691319276ec5ff064366f9a913f5f4103ccd") ; main
-(source x-top       "https://github.com/jonruttan/x-top.git" "c788262087e32a3232133bdb5146636879b8534a") ; main
+(source x-top       "https://github.com/jonruttan/x-top.git" "66a3f38567e16f9039e03fd22a84c3ca72ca4f1f") ; main
 (source x-lib-gfx   "https://github.com/jonruttan/x-lib-gfx.git" "8f41a43006d11ed12f7a9b97a4ec2452fa4d15e2") ; v0.3.0
 (source x-lib-vt    "https://github.com/jonruttan/x-lib-vt.git" "adf63d7d6c95829f49c6da1af13be2251df3a780") ; v0.2.0
-(source x-lib-tui   "https://github.com/jonruttan/x-lib-tui.git" "dad3c5641869bdc264fcefa16ff26089bd0ec981") ; v0.2.0
+(source x-lib-tui   "https://github.com/jonruttan/x-lib-tui.git" "4e4fb15dda506527829299970648f0075bd898ec") ; v0.3.0
+(source x-lib-editor "https://github.com/jonruttan/x-lib-editor.git" "4448c12ca38f56a8c875466e15d638f406056359") ; v0.3.0
 (source x-bundle    "https://github.com/jonruttan/x-bundle.git" "2eac2d51157397adcd99e01d98842ceeeb750454") ; main
 
 (track x-lang      release)
@@ -56,4 +57,5 @@
 (track x-lib-gfx   release)
 (track x-lib-vt    release)
 (track x-lib-tui   release)
+(track x-lib-editor release)
 (track x-bundle    main)
