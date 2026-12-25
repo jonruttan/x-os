@@ -10,7 +10,7 @@
 ;
 ; Both tools read this file as text, a row a line.
 
-(source x-lang      "https://github.com/jonruttan/x-lang.git"      "804f066ce3a3383942dd70d94abc6feb4aed2fc5") ; v0.71.0
+(source x-lang      "https://github.com/jonruttan/x-lang.git"      "51b8b809b27d469448d4904ec9278fc5371650e6") ; v0.72.0
 (source x-ash       "https://github.com/jonruttan/x-ash.git"       "8334cd44fa676d4d485b97688b2501291a5e1140") ; main
 (source x-coreutils "https://github.com/jonruttan/x-coreutils.git" "867c3f4f7b73b522ce4b0469c912265e68bb74c8") ; main
 (source x-grep      "https://github.com/jonruttan/x-grep.git" "dc9165f4f99b76e5f36a6532094e2d0bc82e0a21") ; main
