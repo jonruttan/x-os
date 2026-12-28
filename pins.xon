@@ -12,7 +12,7 @@
 
 (source x-lang      "https://github.com/jonruttan/x-lang.git"      "51b8b809b27d469448d4904ec9278fc5371650e6") ; v0.72.0
 (source x-ash       "https://github.com/jonruttan/x-ash.git"       "cae714a30bdd73dbbf592e1cf9f883d23617c0dd") ; main
-(source x-coreutils "https://github.com/jonruttan/x-coreutils.git" "fec9807c0279f44543d16d463b85b130a0d753e0") ; main
+(source x-coreutils "https://github.com/jonruttan/x-coreutils.git" "6dabf017a1899dcbc555b4b6c617fc90f7cead9f") ; main
 (source x-grep      "https://github.com/jonruttan/x-grep.git" "dc9165f4f99b76e5f36a6532094e2d0bc82e0a21") ; main
 (source x-sed       "https://github.com/jonruttan/x-sed.git" "f2b313e77832f5185f4ff7f4ac8eb5f92bff4825") ; main
 (source x-awk       "https://github.com/jonruttan/x-awk.git" "b3ef89332a16868ddcf0f0a33d6c2f2070f1d3ce") ; main
@@ -22,7 +22,7 @@
 (source x-make      "https://github.com/jonruttan/x-make.git" "11acf53c44f0454c11d9fc3439fd8639d61f372c") ; main
 (source x-infocom   "https://github.com/jonruttan/x-infocom.git" "4d7ec0dff37069b62660a2ca748763a302f432ab") ; main
 (source x-ssh       "https://github.com/jonruttan/x-ssh.git" "6bed7d4d131c93243a50630f7c1a30ead8640a1f") ; main
-(source x-git       "https://github.com/jonruttan/x-git.git" "68d4632b4afe47cdc619b667890692e69dee0fa1") ; main
+(source x-git       "https://github.com/jonruttan/x-git.git" "1b6abf72e924b7378a3b2c7de4f03f094ba562f0") ; main
 (source x-tmux      "https://github.com/jonruttan/x-tmux.git" "411f0ed15159510456982341ccf20e1d3d2227c3") ; main
 (source x-browse    "https://github.com/jonruttan/x-browse.git" "33c98d3a37caf5167f8f0e01bb8254f44b9c083b") ; main
 (source x-chess     "https://github.com/jonruttan/x-chess.git" "2c3591c9b2fd36f68722f6d859e76aa9db9934cf") ; main
@@ -31,7 +31,7 @@
 (source x-top       "https://github.com/jonruttan/x-top.git" "66a3f38567e16f9039e03fd22a84c3ca72ca4f1f") ; main
 (source x-lib-gfx   "https://github.com/jonruttan/x-lib-gfx.git" "8f41a43006d11ed12f7a9b97a4ec2452fa4d15e2") ; v0.3.0
 (source x-lib-vt    "https://github.com/jonruttan/x-lib-vt.git" "adf63d7d6c95829f49c6da1af13be2251df3a780") ; v0.2.0
-(source x-lib-tui   "https://github.com/jonruttan/x-lib-tui.git" "4e4fb15dda506527829299970648f0075bd898ec") ; v0.3.0
+(source x-lib-tui   "https://github.com/jonruttan/x-lib-tui.git" "a8b425f4c8f9f89d9c7b5d7a0a1c1b61823581d0") ; v0.4.0
 (source x-lib-editor "https://github.com/jonruttan/x-lib-editor.git" "4448c12ca38f56a8c875466e15d638f406056359") ; v0.3.0
 (source x-bundle    "https://github.com/jonruttan/x-bundle.git" "e65336395ff73907c80b320a86e34403a8b5649a") ; main
 
