@@ -211,6 +211,24 @@ await $shell_prompt "shell prompt after roguelike"
 send "echo back-from-roguelike\r"
 await_line "back-from-roguelike" "answer from the shell after roguelike"
 
+# cast: the shell recorded at the terminal, a command in it, exit ending
+# the recording, and the recording written out again with no waits.
+await $shell_prompt "shell prompt before cast"
+send "cast rec /tmp/shell.cast\r"
+await "recording to /tmp/shell.cast" "the line that says cast is recording"
+await $shell_prompt "the recorded shell's prompt"
+send "echo recorded-\$((6*7))\r"
+await_line "recorded-42" "answer from the recorded shell"
+await $shell_prompt "the recorded shell's second prompt"
+send "exit\r"
+await "recording ended: /tmp/shell.cast" "the line that says the recording ended"
+await $shell_prompt "shell prompt after cast rec"
+send "cast cat /tmp/shell.cast\r"
+await_line "recorded-42" "the recorded answer, written again"
+await $shell_prompt "shell prompt after cast cat"
+send "echo back-from-cast\r"
+await_line "back-from-cast" "answer from the shell after cast"
+
 # tmux: a session's status line, a command in its pane, a split and a
 # command in the new pane, C-b d back to the shell with the server still
 # running, ls and attach to it, copy mode and out of it, a second window

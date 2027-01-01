@@ -37,3 +37,4 @@
 (command roguelike        roguelike "roguelike.x")
 (command doc              doc "doc.x")
 (command htop             top "htop.x")
+(command cast             cast)

@@ -10,7 +10,7 @@
 ;
 ; Both tools read this file as text, a row a line.
 
-(source x-lang      "https://github.com/jonruttan/x-lang.git"      "433b3406a19b7dda3876244b413309006ee0fb07") ; v0.73.0
+(source x-lang      "https://github.com/jonruttan/x-lang.git"      "8c8b568209106d01a23311d297be3c535fd86642") ; v0.74.0
 (source x-ash       "https://github.com/jonruttan/x-ash.git"       "cae714a30bdd73dbbf592e1cf9f883d23617c0dd") ; main
 (source x-coreutils "https://github.com/jonruttan/x-coreutils.git" "34fd8af9629a989055862c992f01728dff30f0f9") ; main
 (source x-grep      "https://github.com/jonruttan/x-grep.git" "7093c0042426259e5aa48e2bac95c74af753c8c7") ; main
@@ -29,6 +29,7 @@
 (source x-roguelike "https://github.com/jonruttan/x-roguelike.git" "62d6bf2a96f262a0df3d8d4e686c7e1b77875a25") ; main
 (source x-doc       "https://github.com/jonruttan/x-doc.git" "3f334815ac34c743cb199e55ae702fe5277cb535") ; main
 (source x-top       "https://github.com/jonruttan/x-top.git" "5169ae40ea61f0fcdba805d22e146d277c4baafc") ; main
+(source x-cast      "https://github.com/jonruttan/x-cast.git" "a7d49063d67cb10e50270e423ea94040d7947e10") ; v0.1.0
 (source x-lib-gfx   "https://github.com/jonruttan/x-lib-gfx.git" "8f41a43006d11ed12f7a9b97a4ec2452fa4d15e2") ; v0.3.0
 (source x-lib-vt    "https://github.com/jonruttan/x-lib-vt.git" "adf63d7d6c95829f49c6da1af13be2251df3a780") ; v0.2.0
 (source x-lib-tui   "https://github.com/jonruttan/x-lib-tui.git" "a8b425f4c8f9f89d9c7b5d7a0a1c1b61823581d0") ; v0.4.0
@@ -54,6 +55,7 @@
 (track x-roguelike main)
 (track x-doc       main)
 (track x-top       main)
+(track x-cast      release)
 (track x-lib-gfx   release)
 (track x-lib-vt    release)
 (track x-lib-tui   release)
