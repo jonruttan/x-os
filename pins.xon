@@ -24,7 +24,7 @@
 (source x-ssh       "https://github.com/jonruttan/x-ssh.git" "bf5b8d5be1080a87df99b09334c4592ab24e7a50") ; main
 (source x-git       "https://github.com/jonruttan/x-git.git" "1b6abf72e924b7378a3b2c7de4f03f094ba562f0") ; main
 (source x-tmux      "https://github.com/jonruttan/x-tmux.git" "5860e17e1d4cea438c5d588e9663b71ccf3b56ec") ; main
-(source x-browse    "https://github.com/jonruttan/x-browse.git" "940ed74287e260ce23a197a6d9c639461d7000e6") ; main
+(source x-browse    "https://github.com/jonruttan/x-browse.git" "ea79733aa63ba1488b6e8790ba9c2b64a32df2db") ; main
 (source x-chess     "https://github.com/jonruttan/x-chess.git" "f00c920c63e941cd6d4f78ca04e97603efe6bcf6") ; main
 (source x-roguelike "https://github.com/jonruttan/x-roguelike.git" "62d6bf2a96f262a0df3d8d4e686c7e1b77875a25") ; main
 (source x-doc       "https://github.com/jonruttan/x-doc.git" "3f334815ac34c743cb199e55ae702fe5277cb535") ; main
