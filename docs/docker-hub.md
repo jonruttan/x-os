@@ -29,6 +29,7 @@ For `linux/amd64` and `linux/arm64`.
 | `chess` | [x-chess](https://github.com/jonruttan/x-chess): a chess engine; on a terminal a game against it, in SAN or long algebraic, with `help` for the commands; fed lines that start with `uci`, the Universal Chess Interface |
 | `roguelike` | [x-roguelike](https://github.com/jonruttan/x-roguelike): a dungeon crawl of rooms, creatures, things to work out and one life, its content read from a set of `.xon` files; `?` lists the keys, `S` saves, `roguelike scores` lists the best games |
 | `htop` | [x-top](https://github.com/jonruttan/x-top): an interactive process viewer after htop: meters for each CPU, memory and swap, the processes sorted by any column, flat or as a tree; `/` searches, `\` filters, `u` shows one user's, F9 sends a signal, F7 and F8 change the nice value, F1 lists the keys; `htop -D` draws one screen to standard output |
+| `cast` | [x-cast](https://github.com/jonruttan/x-cast): terminal recording and playback: `cast rec FILE` records the shell as an asciicast, `cast play FILE` replays it, `cast edit` writes it again with other times, and `cast render` makes a web page (`--page`), an animated SVG (`--svg`) or a GIF (`--gif`) of it |
 | `vi` | the editor, an x-coreutils applet |
 | `x` | x itself: `x`, `x -l xe`, `x -l LANG` |
 | `poweroff`, `reboot`, `halt` | flush and make the `reboot` system call |

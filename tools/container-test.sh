@@ -63,6 +63,11 @@ script() {
 		'roguelike scores | sed -e s/^/roguelike-/' \
 		'htop -V | sed -e s/^/htop-/' \
 		'COLUMNS=100 LINES=12 htop -D -d 2 | grep -e "PID USER" | sed -e "s/^ */htop-/" -e "s/  .*//"' \
+		'cast -V | sed -e s/^/cast-/' \
+		"cast rec -c 'echo cast-says-\$((6*7))' /tmp/one.cast > /dev/null" \
+		"cast cat /tmp/one.cast | tr -d '\\r'" \
+		'cast render --page -o /tmp/one.html /tmp/one.cast && grep -c "class=.x-cast" /tmp/one.html | sed -e s/^/cast-page-/' \
+		'cast render --gif -o /tmp/one.gif /tmp/one.cast && head -c 6 /tmp/one.gif | grep -c GIF89a | sed -e s/^/cast-gif-/' \
 		'mkdir -p /etc/ssh && ssh-keygen -A > /dev/null' \
 		"ssh-keygen -q -t ed25519 -N '' -f /tmp/userkey" \
 		'mkdir -p /root/.ssh' \
@@ -130,6 +135,10 @@ roguelike-x-roguelike 0\.1\.0$
 ^roguelike-No games yet\.$
 ^htop-x-top 0\.1\.0$
 ^htop-PID USER$
+^cast-x-cast 0\.1\.0$
+^cast-says-42$
+^cast-page-[1-9]
+^cast-gif-1$
 ^ssh-says-42$
 ^agent-says-36$
 ^alice-uid-1000-in-/home/alice$
@@ -166,4 +175,4 @@ if [ "$failed" -ne 0 ]; then
 	printf '%s\n' "--- output" "$out" >&2
 	exit 1
 fi
-echo "container-test: $platform ran the shell, the applets, a pipeline, grep, sed, awk, cc, x, logo, python, make, infocom, ssh, its agent, a second user, git, tmux, browse, doc, chess, roguelike and htop"
+echo "container-test: $platform ran the shell, the applets, a pipeline, grep, sed, awk, cc, x, logo, python, make, infocom, ssh, its agent, a second user, git, tmux, browse, doc, chess, roguelike, htop and cast"
